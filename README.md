@@ -62,3 +62,4 @@ Turn on the unified inbox, then set up one saved search folder before you add a 
 Thunderbird and the Mozilla name are trademarks of their respective owners. This page is an independent, unofficial write up for informational purposes and is not affiliated with or endorsed by Mozilla.
 
 <!-- m:0e33f61e8b -->
+
